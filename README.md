@@ -64,3 +64,8 @@ L'interfaccia è in italiano per impostazione predefinita. Il pulsante `عربي
 ## Contenuti da verificare prima dell'uso definitivo
 
 I fatti delle cinque storie (date approssimative, dettagli degli episodi, in particolare per la Sīrat Banī Hilāl, che varia molto fra le versioni regionali, e per lo Shāhnāmeh) sono scritti a partire da conoscenze generali e vanno controllati su fonti prima di un uso stabile. Le coste della mappa derivano da Natural Earth (pubblico dominio) e sono semplificate.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): API, funzioni, applicazioni, dipendenze e limiti.
